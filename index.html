@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Tienda - E-commerce</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <nav>
+        <span class="logo">Mi Tienda</span>
+        <div>
+            <a onclick="showHome()">Inicio</a>
+            <a onclick="showCart()">Carro</a>
+        </div>
+    </nav>
+
+    <div id="homePage" class="container">
+        <h2>Productos</h2>
+        <div class="grid" id="productList"></div>
+    </div>
+
+    <div id="productPage" class="container"></div>
+
+    <div id="cartPage" class="container">
+        <h2>Carro de compras</h2>
+        <p id="cartMessage">Tu carro está vacío.</p>
+        <ul id="cartItems"></ul>
+    </div>
+
+    <footer>© 2025 Mi Tienda. Todos los derechos reservados.</footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
